@@ -1,0 +1,17 @@
+{
+  "name": "utest-playwright",
+  "version": "1.0.0",
+  "description": "Prueba Técnica QA Comercial Card - Automatización en Playwright reemplazando Serenity",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:debug": "npx playwright test --debug",
+    "test:headed": "npx playwright test --headed",
+    "test:ci": "npx playwright test --reporter=junit,html",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^24.9.1",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,11 @@
+# Prueba Técnica QA - Playwright
+
+Automatización del proceso de registro en [uTest](https://utest.com) desarrollada con **Playwright**.
+## Requerimientos
+ -Node js a últimas versiones
+ -Editor de código VS Code
+ 
+## Instalación
+```bash
+npm install
+npx playwright install
